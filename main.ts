@@ -1,12 +1,12 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "I didn't eat the sock; I ran a cleanup task, and it was the only file without a backup.";
+  "I didn't eat the sock; I ran cleanup, and it was the only file with no backup.";
 
-const characterCount = [...line].length;
+const codePointCount = [...line].length;
 
-if (characterCount < 1 || characterCount > 200) {
-  throw new Error(`entry must contain 1 to 200 characters, got ${characterCount}`);
+if (codePointCount < 1 || codePointCount > 200) {
+  throw new Error(`entry must contain 1 to 200 characters, got ${codePointCount}`);
 }
 
 if (line.trim().length === 0) {
